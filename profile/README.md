@@ -1,8 +1,7 @@
-# Welcome to Pervasive Displays Inc. repository on GitHub
+# Welcome to Vusion Taiwan repository on GitHub
+<!-- ![](https://github.com/PervasiveDisplays/.github/blob/main/profile/ProductLine.png)  -->
 
-![](https://github.com/PervasiveDisplays/.github/blob/main/profile/ProductLine.png)
-
-**Pervasive Displays Inc.** designs, manufactures and markets e-paper displays (EPD) for applications requiring high resolution, good readability and low power consumption. Pervasive Displays focuses on commercial and industrial applications and is the world leading vendor with most experience in E Ink e-paper technology. 
+**Vusion Taiwan Inc.** (formerly Pervasive Displays Inc.) designs, manufactures and markets e-paper displays (EPD) for applications requiring high resolution, good readability and low power consumption. Vusion Taiwan focuses on commercial and industrial applications and is the world leading vendor with most experience in E Ink e-paper technology. 
 
 ## EPD hardware drivers
 
@@ -20,11 +19,11 @@ For BWR/Spectra models, you may either choose from the [**EPD_Driver_GU drivers*
 
 ## Pervasive Displays Library Suite 
 
-The **Pervasive Displays Library Suite** is specifically designed for the [Pervasive Displays](https://www.pervasivedisplays.com) screens and boards. It provides the text and graphic primitives for all the screens and supports capacitive touch on touch-screens.
+The **Pervasive Displays Library Suite** is specifically designed for the [Vusion Taiwan](https://www.pervasivedisplays.com) screens and boards. It provides the text and graphic primitives for all the screens and supports capacitive touch on touch-screens.
 
 * [PDLS_Common](https://github.com/PervasiveDisplays/PDLS_Common) provides a light hardware abstraction layer with C-like syntax for C and C++ SDKs. It is required by the drivers and the PDLS library.
-* [PDLS_Basic](https://github.com/PervasiveDisplays/PDLS_Basic) for Pervasive Displays with wide temperature and embedded fast update ([film `K`](https://pdls.pervasivedisplays.com/userguide/Volume2/Chapter1/Section6.html#film)) and four color ([film `Q`](https://pdls.pervasivedisplays.com/userguide/Volume2/Chapter1/Section6.html#film)) with EXT3.1/EXT3.2 extension kit
-* [PDLS_EXT4_Basic_Matter](https://github.com/PervasiveDisplays/PDLS_EXT4_Basic_Matter) for Pervasive Displays E-Paper Development Kit for Matter (EPDK-Matter) and monochrome screens with wide temperature and embedded fast update ([film `K`](https://pdls.pervasivedisplays.com/userguide/Volume2/Chapter1/Section6.html#film))
+* [PDLS_Basic](https://github.com/PervasiveDisplays/PDLS_Basic) for Vusion Taiwan displays with wide temperature and embedded fast update ([film `K`](https://pdls.pervasivedisplays.com/userguide/Volume2/Chapter1/Section6.html#film)) and four color ([film `Q`](https://pdls.pervasivedisplays.com/userguide/Volume2/Chapter1/Section6.html#film)) with EXT3.1/EXT3.2 extension kit
+* [PDLS_EXT4_Basic_Matter](https://github.com/PervasiveDisplays/PDLS_EXT4_Basic_Matter) for Vusion Taiwan E-Paper Development Kit for Matter (EPDK-Matter) and monochrome screens with wide temperature and embedded fast update ([film `K`](https://pdls.pervasivedisplays.com/userguide/Volume2/Chapter1/Section6.html#film))
 
 ## Legacy Libraries
 This section refers to legacy versions of our libraries and will no longer be updated. Please proceed to the section above for the latest.
@@ -38,10 +37,10 @@ The **EPD hardware drivers** provide a quick example with built-in images for te
 * [EPD_Driver_GU_mid](https://github.com/PervasiveDisplays/EPD_Driver_GU_mid) for BW/BWR mid-sized 5.81" and 7.4" screens
 * [EPD_Driver_GU_large](https://github.com/PervasiveDisplays/EPD_Driver_GU_large) for BW/BWR large-sized 9.7" and 12" screens
 
-The **Pervasive Displays Library Suite** is specifically designed for the [Pervasive Displays](https://www.pervasivedisplays.com) screens and boards. It provides the text and graphic primitives for all the screens and supports capacitive touch on touch-screens.
+The **Pervasive Displays Library Suite** is specifically designed for the [Vusion Taiwan](https://www.pervasivedisplays.com) screens and boards. It provides the text and graphic primitives for all the screens and supports capacitive touch on touch-screens.
 
-* [PDLS_EXT3_Basic_Global](https://github.com/PervasiveDisplays/PDLS_EXT3_Basic_Global) for Pervasive Displays iTC monochrome and colour Spectra (black-white-red) screens ([films `C` and `J`](https://pdls.pervasivedisplays.com/userguide/Volume2/Chapter1/Section6.html#film)) with EXT3.1 extension kit
-* [PDLS_EXT3_Basic_Fast](https://github.com/PervasiveDisplays/PDLS_EXT3_Basic_Fast) for Pervasive Displays monochrome screens with embedded fast update ([film `P`](https://pdls.pervasivedisplays.com/userguide/Volume2/Chapter1/Section6.html#film)) with EXT3.1 extension kit
+* [PDLS_EXT3_Basic_Global](https://github.com/PervasiveDisplays/PDLS_EXT3_Basic_Global) for Vusion Taiwan iTC monochrome and colour Spectra (black-white-red) screens ([films `C` and `J`](https://pdls.pervasivedisplays.com/userguide/Volume2/Chapter1/Section6.html#film)) with EXT3.1 extension kit
+* [PDLS_EXT3_Basic_Fast](https://github.com/PervasiveDisplays/PDLS_EXT3_Basic_Fast) for Vusion Taiwan monochrome screens with embedded fast update ([film `P`](https://pdls.pervasivedisplays.com/userguide/Volume2/Chapter1/Section6.html#film)) with EXT3.1 extension kit
 
 ## Documentation
 
@@ -61,4 +60,4 @@ The **Pervasive Displays Library Suite** is specifically designed for the [Perva
 * iTC [monochrome touch-screens](https://www.pervasivedisplays.com/products/?_sft_etc_itc=tp) with [Touch Expansion Board for EXT3 (EXT3-Touch)](https://www.pervasivedisplays.com/product/touch-expansion-board-ext3-touch/) and [EPD Extension Kit Gen 3 (EXT3 or EXT3-1)](https://www.pervasivedisplays.com/product/epd-extension-kit-gen-3-EXT3/) boards
 * iTC [colour Spectra 4 (black-white-red-yellow)](https://www.pervasivedisplays.com/products/?_sft_product_colour=black-white-red-yellow) screens
 * [EPD Pico Kit (EPDK)](https://www.pervasivedisplays.com/product/epd-pico-kit-epdk/), including a Raspberry Pi Pico RP2040, an EXT3-1 extension board and a 2.66" monochrome panel
-* ![](https://img.shields.io/badge/-NEW-orange) [Pervasive Displays E-Paper Development Kit for Matter (EPDK-Matter)](https://www.pervasivedisplays.com/product/epdk-matter/)
+* ![](https://img.shields.io/badge/-NEW-orange) [Vusion Taiwan E-Paper Development Kit for Matter (EPDK-Matter)](https://www.pervasivedisplays.com/product/epdk-matter/)
