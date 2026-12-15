@@ -1,4 +1,7 @@
-![](https://github.com/PervasiveDisplays/.github/blob/main/profile/logo-vusion.svg)
+<p align="center">
+<img src="https://github.com/PervasiveDisplays/.github/blob/main/profile/logo-vusion.svg" alt="Descriptive alt text" width="50%">
+</p>
+
 # Welcome to Vusion Taiwan repository on GitHub
 
 **Vusion Taiwan Inc.** (formerly Pervasive Displays Inc.) designs, manufactures and markets e-paper displays (EPD) for applications requiring high resolution, good readability and low power consumption. Vusion Taiwan focuses on commercial and industrial applications and is the world leading vendor with most experience in E Ink e-paper technology. 
